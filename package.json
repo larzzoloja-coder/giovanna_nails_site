@@ -1,0 +1,15 @@
+{
+  "name": "giovanna-nails-site",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.0"
+  },
+  "stackblitz": {
+    "startCommand": "npm start"
+  }
+}
